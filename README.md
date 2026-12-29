@@ -9,7 +9,8 @@ the final weigth is about 7,5 grams
 
 <img width="788" height="509" alt="obrazek" src="https://github.com/user-attachments/assets/f332a6ca-ecb0-40bf-bf59-0f8ca7651156" />
 
-those bumps are there to hold the phoe in diferent angles
+those bumps are there to hold the phoe in diferent angles the hinge should work and it should fold to a prety compact size even the hinge isnt really big so there shouldnt be a problem with storage<img width="671" height="512" alt="obrazek" src="https://github.com/user-attachments/assets/8b0e5be3-3a2d-4a08-9e47-23869d58218b" />
+
 
 ## Bill Off Materials (BOM):
 
