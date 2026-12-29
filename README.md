@@ -1,6 +1,9 @@
 # phone-stand
 a foldable phone stand
-you can find this project also on [Printables](https://www.printables.com/model/1987967-phone-stand)
+
+you can find this project also on [Printables](https://www.printables.com/model/1987967-phone-stand) <img width="821" height="757" alt="obrazek" src="https://github.com/user-attachments/assets/c6f4513a-2ddf-4a00-9009-533bddead833" />
+<img width="1413" height="543" alt="obrazek" src="https://github.com/user-attachments/assets/00b058a1-2149-4a54-b1aa-46b3be73d466" />
+
 
 <img width="1205" height="736" alt="obrazek" src="https://github.com/user-attachments/assets/5b35b2ca-6abd-49cd-8da4-0b6bdbe96576" />
 <img width="1289" height="764" alt="obrazek" src="https://github.com/user-attachments/assets/774a9b92-24a6-407b-8a51-5692bd3bf234" />
